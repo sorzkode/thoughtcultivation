@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sorzkode.github.io/thoughtcultivation/sitemap.xml
